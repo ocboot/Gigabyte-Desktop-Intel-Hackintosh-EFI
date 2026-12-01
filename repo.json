@@ -1,0 +1,217 @@
+{
+  "repo": "Gigabyte-Desktop-Intel-Hackintosh-EFI",
+  "org": "ocboot",
+  "platform": "Intel",
+  "device_type": "Desktop",
+  "display_name": "Gigabyte Desktop Intel",
+  "description": "OpenCore 1.0.8 Hackintosh EFI configurations for Gigabyte Desktop Intel (28 models) — https://ocboot.com",
+  "topics": [
+    "hackintosh",
+    "opencore",
+    "opencore-efi",
+    "efi",
+    "macos",
+    "ocboot",
+    "desktop",
+    "intel",
+    "gigabyte"
+  ],
+  "models": [
+    {
+      "rel": "台式机/Intel/Gigabyte/B150",
+      "slug": "gigabyte-b150-series-efi",
+      "title_en": "Gigabyte B150 Series",
+      "folder": "Gigabyte-B150-Series",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/Intel/Gigabyte/B250",
+      "slug": "gigabyte-b250-series-efi",
+      "title_en": "Gigabyte B250 Series",
+      "folder": "Gigabyte-B250-Series",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/Intel/Gigabyte/B360",
+      "slug": "gigabyte-b360-series-efi",
+      "title_en": "Gigabyte B360 Series",
+      "folder": "Gigabyte-B360-Series",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/Intel/Gigabyte/B365",
+      "slug": "gigabyte-b365-series-efi",
+      "title_en": "Gigabyte B365 Series",
+      "folder": "Gigabyte-B365-Series",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/Intel/Gigabyte/B460",
+      "slug": "gigabyte-b460-series-efi",
+      "title_en": "Gigabyte B460 Series",
+      "folder": "Gigabyte-B460-Series",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/Intel/Gigabyte/B560",
+      "slug": "gigabyte-b560-series-efi",
+      "title_en": "Gigabyte B560 Series",
+      "folder": "Gigabyte-B560-Series",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/Intel/Gigabyte/B660",
+      "slug": "gigabyte-b660-series-efi",
+      "title_en": "Gigabyte B660 Series",
+      "folder": "Gigabyte-B660-Series",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/Intel/Gigabyte/B75",
+      "slug": "gigabyte-b75-series-efi",
+      "title_en": "Gigabyte B75 Series",
+      "folder": "Gigabyte-B75-Series",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/Intel/Gigabyte/B760",
+      "slug": "gigabyte-b760-series-efi",
+      "title_en": "Gigabyte B760 Series",
+      "folder": "Gigabyte-B760-Series",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/Intel/Gigabyte/B85",
+      "slug": "gigabyte-b85-series-efi",
+      "title_en": "Gigabyte B85 Series",
+      "folder": "Gigabyte-B85-Series",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/Intel/Gigabyte/H310",
+      "slug": "gigabyte-h310-series-efi",
+      "title_en": "Gigabyte H310 Series",
+      "folder": "Gigabyte-H310-Series",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/Intel/Gigabyte/H410",
+      "slug": "gigabyte-h410-series-efi",
+      "title_en": "Gigabyte H410 Series",
+      "folder": "Gigabyte-H410-Series",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/Intel/Gigabyte/H61",
+      "slug": "gigabyte-h61-series-efi",
+      "title_en": "Gigabyte H61 Series",
+      "folder": "Gigabyte-H61-Series",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/Intel/Gigabyte/H77",
+      "slug": "gigabyte-h77-series-efi",
+      "title_en": "Gigabyte H77 Series",
+      "folder": "Gigabyte-H77-Series",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/Intel/Gigabyte/H81",
+      "slug": "gigabyte-h81-series-efi",
+      "title_en": "Gigabyte H81 Series",
+      "folder": "Gigabyte-H81-Series",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/Intel/Gigabyte/X150",
+      "slug": "gigabyte-x150-series-efi",
+      "title_en": "Gigabyte X150 Series",
+      "folder": "Gigabyte-X150-Series",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/Intel/Gigabyte/Z170",
+      "slug": "gigabyte-z170-series-efi",
+      "title_en": "Gigabyte Z170 Series",
+      "folder": "Gigabyte-Z170-Series",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/Intel/Gigabyte/Z270",
+      "slug": "gigabyte-z270-series-efi",
+      "title_en": "Gigabyte Z270 Series",
+      "folder": "Gigabyte-Z270-Series",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/Intel/Gigabyte/Z370",
+      "slug": "gigabyte-z370-series-efi",
+      "title_en": "Gigabyte Z370 Series",
+      "folder": "Gigabyte-Z370-Series",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/Intel/Gigabyte/Z390",
+      "slug": "gigabyte-z390-series-efi",
+      "title_en": "Gigabyte Z390 Series",
+      "folder": "Gigabyte-Z390-Series",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/Intel/Gigabyte/Z490",
+      "slug": "gigabyte-z490-series-efi",
+      "title_en": "Gigabyte Z490 Series",
+      "folder": "Gigabyte-Z490-Series",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/Intel/Gigabyte/Z590",
+      "slug": "gigabyte-z590-series-efi",
+      "title_en": "Gigabyte Z590 Series",
+      "folder": "Gigabyte-Z590-Series",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/Intel/Gigabyte/Z68",
+      "slug": "gigabyte-z68-series-efi",
+      "title_en": "Gigabyte Z68 Series",
+      "folder": "Gigabyte-Z68-Series",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/Intel/Gigabyte/Z690",
+      "slug": "gigabyte-z690-series-efi",
+      "title_en": "Gigabyte Z690 Series",
+      "folder": "Gigabyte-Z690-Series",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/Intel/Gigabyte/Z77",
+      "slug": "gigabyte-z77-series-efi",
+      "title_en": "Gigabyte Z77 Series",
+      "folder": "Gigabyte-Z77-Series",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/Intel/Gigabyte/Z790",
+      "slug": "gigabyte-z790-series-efi",
+      "title_en": "Gigabyte Z790 Series",
+      "folder": "Gigabyte-Z790-Series",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/Intel/Gigabyte/Z87",
+      "slug": "gigabyte-z87-series-efi",
+      "title_en": "Gigabyte Z87 Series",
+      "folder": "Gigabyte-Z87-Series",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/Intel/Gigabyte/Z97",
+      "slug": "gigabyte-z97-series-efi",
+      "title_en": "Gigabyte Z97 Series",
+      "folder": "Gigabyte-Z97-Series",
+      "version": "1.0.8"
+    }
+  ]
+}
